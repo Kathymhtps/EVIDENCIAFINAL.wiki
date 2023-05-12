@@ -1,0 +1,1 @@
+Acerca de la Aplicación: La aplicación es un sistema de administración de citas para un consultorio clínico. Permite a los administradores agregar doctores y pacientes, asignar citas, ver listas de doctores y pacientes, y agendar citas. Está diseñada para facilitar la gestión eficiente de las citas médicas en el consultorio.
